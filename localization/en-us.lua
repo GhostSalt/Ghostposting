@@ -850,6 +850,13 @@ return {
                     "{C:attention}Reward{}: {C:tarot}+Charm Tag{}"
                 }
             },
+            gstpst_objectsona_3 = {
+                name = "General Knowledge",
+                text =
+                {
+                    ""
+                }
+            },
         }
     },
     misc = {
