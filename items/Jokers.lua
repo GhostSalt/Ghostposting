@@ -2101,7 +2101,172 @@ if not next(SMODS.find_mod("ColdBeans")) then --Man Face, Splash Man, Face
   })
 end
 
-do --Boris
+do --Adrian Christian Hernandez, Under the Water, byeah, Boris
+  SMODS.Sound({
+    key = "adrian_christian_hernandez",
+    path = "gstpst_adrian_christian_hernandez.ogg"
+  })
+
+  SMODS.Joker({
+    key = "adrianchristianhernandez",
+    config = { extra = { current_rerolls = 0, target_rerolls = 6 } },
+    rarity = 1,
+    atlas = "Jokers1",
+    pos = { x = 5, y = 11 },
+    cost = 4,
+    loc_vars = function(self, info_queue, card)
+      return { vars = { card.ability.extra.target_rerolls, card.ability.extra.target_rerolls - card.ability.extra.current_rerolls } }
+    end,
+    blueprint_compat = false,
+    eternal_compat = true,
+    perishable_compat = true,
+    pronouns = "they_them",
+
+    calculate = function(self, card, context)
+      if context.reroll_shop and not context.blueprint then
+        card.ability.extra.current_rerolls = card.ability.extra.current_rerolls + 1
+        if card.ability.extra.current_rerolls >= card.ability.extra.target_rerolls then
+          card.ability.extra.current_rerolls = 0
+          local tag_key = SMODS.poll_object { type = "Tag", append = "adrian_christian_hernandez" }
+          G.E_MANAGER:add_event(Event({
+            func = function()
+              add_tag { key = tag_key }
+              play_sound("generic1", 0.9 + math.random() * 0.1, 0.8)
+              play_sound("holo1", 1.2 + math.random() * 0.1, 0.4)
+              play_sound("gstpst_adrian_christian_hernandez")
+              return true
+            end
+          }))
+          return { message = "+" .. localize { key = tag_key, type = "name_text", set = "Tag" } }
+        else
+          return { message = (card.ability.extra.target_rerolls - card.ability.extra.current_rerolls) .. "" }
+        end
+      end
+    end
+  })
+
+  SMODS.Shader {
+    key = "wavy",
+    path = "gstpst_wavy.fs"
+  }
+
+  SMODS.Joker({
+    key = "underthewater",
+    config = { extra = {} },
+    rarity = 2,
+    atlas = "Jokers1",
+    pos = { x = 6, y = 11 },
+    draw = function(self, card, layer)
+      if self.discovered or card.params.bypass_discovery_center then
+        card.children.center:draw_shader("gstpst_wavy", nil, card.ARGS.send_to_shader)
+      end
+    end,
+    cost = 6,
+    loc_vars = function(self, info_queue, card)
+      info_queue[#info_queue + 1] = G.P_CENTERS.m_lucky
+      return {}
+    end,
+    blueprint_compat = true,
+    eternal_compat = true,
+    perishable_compat = true,
+    pronouns = "he_him",
+    calculate = function(self, card, context)
+      if context.pre_discard and not context.hook and G.GAME.current_round.discards_left <= 1 then
+        local candidates = {}
+        for i = 1, #G.hand.cards do
+          if not next(SMODS.get_enhancements(G.hand.cards[i])) then
+            candidates[#candidates + 1] = G.hand.cards[i]
+          end
+        end
+        if #candidates > 0 then
+          local _card = pseudorandom_element(candidates, pseudoseed("underthewater"))
+
+          G.E_MANAGER:add_event(Event({
+            trigger = "after",
+            delay = 0.4,
+            func = function()
+              play_sound("tarot1")
+              card:juice_up()
+              return true
+            end
+          }))
+
+          G.E_MANAGER:add_event(Event({
+            trigger = "after",
+            delay = 0.15,
+            func = function()
+              _card:flip(); play_sound("card1"); _card:juice_up(0.3, 0.3); return true
+            end
+          }))
+
+          delay(0.2)
+
+          G.E_MANAGER:add_event(Event({
+            trigger = "after",
+            delay = 0.1,
+            func = function()
+              _card:set_ability("m_lucky"); return true
+            end
+          }))
+
+          G.E_MANAGER:add_event(Event({
+            trigger = "after",
+            delay = 0.15,
+            func = function()
+              _card:flip(); play_sound("tarot2", 1, 0.6); _card:juice_up(0.3, 0.3); return true
+            end
+          }))
+
+          return { message = localize { key = "m_lucky", type = "name_text", set = "Enhanced" }, message_card = card }
+        end
+      end
+    end
+  })
+
+  local card_should_draw_base_ref = Card.should_draw_base_shader
+  function Card:should_draw_base_shader()
+    if self.config.center.key == "j_gstpst_underthewater" then return false end
+    return card_should_draw_base_ref(self)
+  end
+
+  SMODS.Sound({
+    key = "byeah",
+    path = "gstpst_byeah.ogg"
+  })
+
+  SMODS.Joker({
+    key = "byeah",
+    config = { extra = { money = 1 } },
+    rarity = 1,
+    atlas = "Jokers1",
+    pos = { x = 7, y = 11 },
+    cost = 5,
+    loc_vars = function(self, info_queue, card)
+      return { vars = { card.ability.extra.money } }
+    end,
+    blueprint_compat = true,
+    eternal_compat = true,
+    perishable_compat = true,
+    pronouns = "they_them",
+    calculate = function(self, card, context)
+      if context.discard and context.other_card:get_id() >= 2 and context.other_card:get_id() <= 10 then
+        if not context.blueprint and not card.ability.extra.byeahed then
+          card.ability.extra.byeahed = true
+          G.E_MANAGER:add_event(Event({
+            func = function()
+              play_sound("gstpst_byeah", 1, 0.6)
+              return true
+            end
+          }))
+        end
+        if context.other_card == context.full_hand[#context.full_hand] then
+          card.ability.extra.byeahed = nil
+        end
+        return { dollars = card.ability.extra.money }
+      end
+    end
+  })
+
   G.gstpst_borisUIX, G.gstpst_borisUIY = 236, 397
   SMODS.Atlas {
     key = "BorisUI",

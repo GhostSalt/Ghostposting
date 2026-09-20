@@ -1,7 +1,7 @@
 return {
     descriptions = {
         Joker = {
-            j_gstpst_markiplier            = {
+            j_gstpst_markiplier               = {
                 name = "Markiplier",
                 text =
                 {
@@ -11,7 +11,7 @@ return {
                     "{C:inactive}(Currently {C:white,X:mult}X#2#{C:inactive} Mult){}"
                 }
             },
-            j_gstpst_markiplier_1          = {
+            j_gstpst_markiplier_1             = {
                 name = "Multiplier",
                 text =
                 {
@@ -21,7 +21,7 @@ return {
                     "{C:inactive}(Currently {C:white,X:mult}X#2#{C:inactive} Mult){}"
                 }
             },
-            j_gstpst_markiplier_2          = {
+            j_gstpst_markiplier_2             = {
                 name = "Market Pire",
                 text =
                 {
@@ -31,7 +31,7 @@ return {
                     "{C:inactive}(Currently {C:white,X:mult}X#2#{C:inactive} Mult){}"
                 }
             },
-            j_gstpst_markiplier_3          = {
+            j_gstpst_markiplier_3             = {
                 name = "Marlinshire",
                 text =
                 {
@@ -41,7 +41,7 @@ return {
                     "{C:inactive}(Currently {C:white,X:mult}X#2#{C:inactive} Mult){}"
                 }
             },
-            j_gstpst_markiplier_4          = {
+            j_gstpst_markiplier_4             = {
                 name = "For Suppliers",
                 text =
                 {
@@ -51,7 +51,7 @@ return {
                     "{C:inactive}(Currently {C:white,X:mult}X#2#{C:inactive} Mult){}"
                 }
             },
-            j_gstpst_markiplier_5          = {
+            j_gstpst_markiplier_5             = {
                 name = "Mark (A Player)",
                 text =
                 {
@@ -61,7 +61,7 @@ return {
                     "{C:inactive}(Currently {C:white,X:mult}X#2#{C:inactive} Mult){}"
                 }
             },
-            j_gstpst_markiplier_6          = {
+            j_gstpst_markiplier_6             = {
                 name = "Market Buyer",
                 text =
                 {
@@ -71,7 +71,7 @@ return {
                     "{C:inactive}(Currently {C:white,X:mult}X#2#{C:inactive} Mult){}"
                 }
             },
-            j_gstpst_markiplier_7          = {
+            j_gstpst_markiplier_7             = {
                 name = "Park For Hire",
                 text =
                 {
@@ -81,7 +81,7 @@ return {
                     "{C:inactive}(Currently {C:white,X:mult}X#2#{C:inactive} Mult){}"
                 }
             },
-            j_gstpst_markiplier_8          = {
+            j_gstpst_markiplier_8             = {
                 name = "Welcome",
                 text =
                 {
@@ -91,7 +91,7 @@ return {
                     "{C:inactive}(Currently {C:white,X:mult}X#2#{C:inactive} Mult){}"
                 }
             },
-            j_gstpst_xnopyt                = {
+            j_gstpst_xnopyt                   = {
                 name = "Tom Scott",
                 text =
                 {
@@ -101,7 +101,7 @@ return {
                     "{C:inactive}(Currently {C:white,X:mult}X#2#{C:inactive} Mult){}"
                 }
             },
-            j_gstpst_gordonramsay          = {
+            j_gstpst_gordonramsay             = {
                 name = "Gordon Ramsay",
                 text =
                 {
@@ -118,7 +118,7 @@ return {
                     }
                 }
             },
-            j_gstpst_edballs               = {
+            j_gstpst_edballs                  = {
                 name = "Ed Balls",
                 text =
                 {
@@ -128,7 +128,7 @@ return {
                     "suit held in hand"
                 }
             },
-            j_gstpst_guystanding           = {
+            j_gstpst_guystanding              = {
                 name = "Guy Standing (Sitting)",
                 text =
                 {
@@ -136,7 +136,7 @@ return {
                     "{C:attention}#1#{} {C:inactive}[#2#]{} hands"
                 }
             },
-            j_gstpst_guystanding_standing  = {
+            j_gstpst_guystanding_standing     = {
                 name = "Guy Standing (Standing)",
                 text =
                 {
@@ -150,7 +150,7 @@ return {
                     }
                 }
             },
-            j_gstpst_crispiestfries        = {
+            j_gstpst_crispiestfries           = {
                 name = "Crispiest Fries",
                 text =
                 {
@@ -159,7 +159,7 @@ return {
                     "some real-world time"
                 }
             },
-            j_gstpst_explodingwatermelon   = {
+            j_gstpst_explodingwatermelon      = {
                 name = "Exploding Watermelon",
                 text =
                 {
@@ -168,7 +168,7 @@ return {
                     "some real-world time"
                 }
             },
-            j_gstpst_holymoly              = {
+            j_gstpst_holymoly                 = {
                 name = "Holy Moly",
                 text =
                 {
@@ -178,7 +178,7 @@ return {
                     "{C:inactive}(Currently {C:mult}+#2#{C:inactive} Mult){}"
                 }
             },
-            j_gstpst_fashionismypassion    = {
+            j_gstpst_fashionismypassion       = {
                 name = "Fashion is my Passion",
                 text =
                 {
@@ -186,7 +186,7 @@ return {
                     "give {C:chips}+#1#{} Chips when scored",
                 }
             },
-            j_gstpst_postaldude            = {
+            j_gstpst_postaldude               = {
                 name = "Postal Dude",
                 text = {
                     {
@@ -203,7 +203,7 @@ return {
                     },
                 },
             },
-            j_gstpst_presidenthathaway     = {
+            j_gstpst_presidenthathaway        = {
                 name = "President Hathaway",
                 text = {
                     {
@@ -217,7 +217,7 @@ return {
                     },
                 },
             },
-            j_gstpst_chuckmcgill           = {
+            j_gstpst_chuckmcgill              = {
                 name = 'Charles "Chuck" McGill{}',
                 text =
                 {
@@ -227,7 +227,7 @@ return {
                     "{C:inactive}(Previous hand: {C:attention}#2#{C:inactive}){}"
                 }
             },
-            j_gstpst_charles               = {
+            j_gstpst_charles                  = {
                 name = "Charles",
                 text =
                 {
@@ -237,7 +237,7 @@ return {
                     "{S:1.1,C:red,E:2}self destructs{}"
                 }
             },
-            j_gstpst_miraclemachine        = {
+            j_gstpst_miraclemachine           = {
                 name = "Miracle Machine",
                 text =
                 {
@@ -246,7 +246,7 @@ return {
                     "{C:inactive}(A, 9, 7, 5, 3){}"
                 }
             },
-            j_gstpst_objectsona            = {
+            j_gstpst_objectsona               = {
                 name = "Objectsona",
                 text =
                 {
@@ -255,7 +255,7 @@ return {
                     "{element:1}"
                 }
             },
-            j_gstpst_jokerkitchen          = {
+            j_gstpst_jokerkitchen             = {
                 name = "Joker Kitchen",
                 text =
                 {
@@ -267,7 +267,7 @@ return {
                     "{C:inactive}(#1#/6 Tarots used){}"
                 }
             },
-            j_gstpst_crazyhamburger        = {
+            j_gstpst_crazyhamburger           = {
                 name = "Crazy Hamburger",
                 text =
                 {
@@ -283,7 +283,7 @@ return {
                     }
                 }
             },
-            j_matador                      = {
+            j_matador                         = {
                 name = "Red Matador",
                 text = {
                     "Earn {C:money}$#1#{} if played",
@@ -296,7 +296,7 @@ return {
                     "using any discards",
                 },
             },
-            j_gstpst_greenmatador          = {
+            j_gstpst_greenmatador             = {
                 name = "Green Matador",
                 text =
                 {
@@ -306,7 +306,7 @@ return {
                     "each {C:attention}Boss Blind{}"
                 }
             },
-            j_gstpst_bluematador           = {
+            j_gstpst_bluematador              = {
                 name = "Blue Matador",
                 text =
                 {
@@ -316,7 +316,7 @@ return {
                     "each {C:attention}Boss Blind{}"
                 }
             },
-            j_gstpst_bozobrain             = {
+            j_gstpst_bozobrain                = {
                 name = "Bozo Brain",
                 text =
                 {
@@ -324,7 +324,7 @@ return {
                     "hand is level {C:attention}1{}"
                 }
             },
-            j_gstpst_thelastsupper         = {
+            j_gstpst_thelastsupper            = {
                 name = "The Last Supper",
                 text =
                 {
@@ -334,7 +334,7 @@ return {
                     "{C:inactive}({C:attention}#3#:#2#{C:inactive}, #4#){}"
                 }
             },
-            j_gstpst_pipelinepunch         = {
+            j_gstpst_pipelinepunch            = {
                 name = "Pipeline Punch",
                 text =
                 {
@@ -344,7 +344,7 @@ return {
                     "to become a {C:attention}Queen{}"
                 }
             },
-            j_gstpst_intentionallyblank    = {
+            j_gstpst_intentionallyblank       = {
                 name = "Intentionally Blank",
                 text =
                 {
@@ -352,7 +352,7 @@ return {
                     "give {C:white,X:mult}X#1#{} Mult"
                 }
             },
-            j_gstpst_zirconiumpants        = {
+            j_gstpst_zirconiumpants           = {
                 name = "Zirconium Pants",
                 text =
                 {
@@ -362,7 +362,7 @@ return {
                     "in hand becomes {C:attention}Steel{}"
                 }
             },
-            j_gstpst_cadonk                = {
+            j_gstpst_cadonk                   = {
                 name = "Cadonk",
                 text =
                 {
@@ -373,7 +373,7 @@ return {
                     "{C:inactive,s:0.8}a Kind / Straight Flush){}"
                 }
             },
-            j_gstpst_personmcdudeguy       = {
+            j_gstpst_personmcdudeguy          = {
                 name = "Person McDudeguy",
                 text =
                 {
@@ -383,7 +383,7 @@ return {
                     "so strong and good"
                 }
             },
-            j_gstpst_demonmcevilmonster    = {
+            j_gstpst_demonmcevilmonster       = {
                 name = "Demon McEvilmonster",
                 text =
                 {
@@ -393,7 +393,7 @@ return {
                     "{C:red}{C:white,X:mult}X#2#{C:red} Mult now grrrrrrr{}"
                 }
             },
-            j_gstpst_manface               = {
+            j_gstpst_manface                  = {
                 name = "Man Face",
                 text = {
                     "When {C:attention}round{} begins,",
@@ -402,7 +402,7 @@ return {
                     "card in your hand",
                 },
             },
-            j_gstpst_splashman             = {
+            j_gstpst_splashman                = {
                 name = "Splash Man",
                 text =
                 {
@@ -416,7 +416,7 @@ return {
                     }
                 }
             },
-            j_gstpst_face                  = {
+            j_gstpst_face                     = {
                 name = "Face",
                 text =
                 {
@@ -425,7 +425,32 @@ return {
                     "when scored"
                 }
             },
-            j_gstpst_boris                 = {
+            j_gstpst_adrianchristianhernandez = {
+                name = "Adrian Christian Hernandez",
+                text =
+                {
+                    "Creates a random {C:attention}Tag{} every",
+                    "{C:attention}#1#{} {C:inactive}[#2#]{} rerolls in the shop"
+                }
+            },
+            j_gstpst_underthewater            = {
+                name = "Under the Water",
+                text =
+                {
+                    "On final {C:red}discard{} of round,",
+                    "an {C:attention}unenhanced{} card in",
+                    "hand becomes {C:attention}Lucky{}"
+                }
+            },
+            j_gstpst_byeah = {
+                name = "byeah",
+                text =
+                {
+                    "Earn {C:money}$#1#{} for each",
+                    "{C:red}discarded{} {C:attention}number{} card"
+                }
+            },
+            j_gstpst_boris                    = {
                 name = "Boris",
                 text =
                 {
@@ -436,7 +461,7 @@ return {
                     "{C:inactive}(#2#){}"
                 }
             },
-            j_gstpst_jimbo                 = {
+            j_gstpst_jimbo                    = {
                 name = "Jimbo",
                 text =
                 {
@@ -445,28 +470,28 @@ return {
                     "{C:red}negative{} ability"
                 }
             },
-            j_gstpst_jimbo_good1           = {
+            j_gstpst_jimbo_good1              = {
                 name = "Jimbo",
                 text =
                 {
                     "{C:attention}+#1#{} hand size"
                 }
             },
-            j_gstpst_jimbo_good2           = {
+            j_gstpst_jimbo_good2              = {
                 name = "Jimbo",
                 text =
                 {
                     "{C:blue}+#1#{} hand per round"
                 }
             },
-            j_gstpst_jimbo_good3           = {
+            j_gstpst_jimbo_good3              = {
                 name = "Jimbo",
                 text =
                 {
                     "{C:red}+#1#{} discard per round"
                 }
             },
-            j_gstpst_jimbo_good4           = {
+            j_gstpst_jimbo_good4              = {
                 name = "Jimbo",
                 text =
                 {
@@ -474,28 +499,28 @@ return {
                     "end of round"
                 }
             },
-            j_gstpst_jimbo_good5           = {
+            j_gstpst_jimbo_good5              = {
                 name = "Jimbo",
                 text =
                 {
                     "{C:mult}+#1#{} Mult"
                 }
             },
-            j_gstpst_jimbo_good6           = {
+            j_gstpst_jimbo_good6              = {
                 name = "Jimbo",
                 text =
                 {
                     "{C:white,X:mult}X#1#{} Mult"
                 }
             },
-            j_gstpst_jimbo_good7           = {
+            j_gstpst_jimbo_good7              = {
                 name = "Jimbo",
                 text =
                 {
                     "{C:chips}+#1#{} Chips"
                 }
             },
-            j_gstpst_jimbo_good8           = {
+            j_gstpst_jimbo_good8              = {
                 name = "Jimbo",
                 text =
                 {
@@ -504,7 +529,7 @@ return {
                     "{V:1}#2#{} suit"
                 }
             },
-            j_gstpst_jimbo_good9           = {
+            j_gstpst_jimbo_good9              = {
                 name = "Jimbo",
                 text =
                 {
@@ -514,7 +539,7 @@ return {
                     "{S:1.1,C:red,E:2}self destructs{}"
                 }
             },
-            j_gstpst_jimbo_good10          = {
+            j_gstpst_jimbo_good10             = {
                 name = "Jimbo",
                 text =
                 {
@@ -524,7 +549,7 @@ return {
                     "{C:inactive}(ex: {C:green}1 in 3{C:inactive} -> {C:green}2 in 3{C:inactive}){}"
                 }
             },
-            j_gstpst_jimbo_good11          = {
+            j_gstpst_jimbo_good11             = {
                 name = "Jimbo",
                 text =
                 {
@@ -532,7 +557,7 @@ return {
                     "when obtained"
                 }
             },
-            j_gstpst_jimbo_good12          = {
+            j_gstpst_jimbo_good12             = {
                 name = "Jimbo",
                 text =
                 {
@@ -540,7 +565,7 @@ return {
                     "per shop"
                 }
             },
-            j_gstpst_jimbo_good13          = {
+            j_gstpst_jimbo_good13             = {
                 name = "Jimbo",
                 text =
                 {
@@ -549,7 +574,7 @@ return {
                     "have at end of round"
                 }
             },
-            j_gstpst_jimbo_good14          = {
+            j_gstpst_jimbo_good14             = {
                 name = "Jimbo",
                 text =
                 {
@@ -558,28 +583,28 @@ return {
                     "than {C:attention}#1#{} cards were played"
                 }
             },
-            j_gstpst_jimbo_bad1            = {
+            j_gstpst_jimbo_bad1               = {
                 name = "Jimbo",
                 text =
                 {
                     "{C:attention}-#1#{} hand size"
                 }
             },
-            j_gstpst_jimbo_bad2            = {
+            j_gstpst_jimbo_bad2               = {
                 name = "Jimbo",
                 text =
                 {
                     "{C:blue}-#1#{} hand per round"
                 }
             },
-            j_gstpst_jimbo_bad3            = {
+            j_gstpst_jimbo_bad3               = {
                 name = "Jimbo",
                 text =
                 {
                     "{C:red}-#1#{} discard per round"
                 }
             },
-            j_gstpst_jimbo_bad4            = {
+            j_gstpst_jimbo_bad4               = {
                 name = "Jimbo",
                 text =
                 {
@@ -587,7 +612,7 @@ return {
                     "{C:attention}#1#{} {C:inactive}[#2#]{} rounds"
                 }
             },
-            j_gstpst_jimbo_bad5            = {
+            j_gstpst_jimbo_bad5               = {
                 name = "Jimbo",
                 text =
                 {
@@ -595,7 +620,7 @@ return {
                     "end of round"
                 }
             },
-            j_gstpst_jimbo_bad6            = {
+            j_gstpst_jimbo_bad6               = {
                 name = "Jimbo",
                 text =
                 {
@@ -604,7 +629,7 @@ return {
                     "chance to {C:red}fail{}"
                 }
             },
-            j_gstpst_jimbo_bad7            = {
+            j_gstpst_jimbo_bad7               = {
                 name = "Jimbo",
                 text =
                 {
@@ -613,7 +638,7 @@ return {
                     "others {C:red}never{} score"
                 }
             },
-            j_gstpst_jimbo_bad8            = {
+            j_gstpst_jimbo_bad8               = {
                 name = "Jimbo",
                 text =
                 {
@@ -621,7 +646,7 @@ return {
                     "gives {C:white,X:mult}X#1#{} Mult"
                 }
             },
-            j_gstpst_cross                 = {
+            j_gstpst_cross                    = {
                 name = "Cross",
                 text =
                 {
@@ -633,7 +658,7 @@ return {
                     "when rotated {C:attention}up{}"
                 }
             },
-            j_gstpst_signedegg             = {
+            j_gstpst_signedegg                = {
                 name = "Signed Egg",
                 text =
                 {
@@ -648,7 +673,7 @@ return {
                     }
                 }
             },
-            j_gstpst_theworldshardestjoker = {
+            j_gstpst_theworldshardestjoker    = {
                 name = "The World's Hardest Joker",
                 text = {
                     "Play {C:attention}#1#{} {C:inactive}[#2#]{} consecutive",
@@ -657,7 +682,7 @@ return {
                     "{C:inactive}(Must have room){}",
                 }
             },
-            j_gstpst_trafficlight          = {
+            j_gstpst_trafficlight             = {
                 name = "Traffic Light",
                 text =
                 {
@@ -667,7 +692,7 @@ return {
                     "hand was played"
                 }
             },
-            j_gstpst_cacklejack            = {
+            j_gstpst_cacklejack               = {
                 name = "Cacklejack",
                 text =
                 {
@@ -677,14 +702,14 @@ return {
                     "{C:inactive}(Cannot create or replace Cacklejacks){}"
                 }
             },
-            j_gstpst_facelesszanyjoker     = {
+            j_gstpst_facelesszanyjoker        = {
                 name = "Faceless Zany Joker",
                 text = {
                     "Earn {C:money}$#1#{} if {C:red}discarded{} cards",
                     "contain a {C:attention}3 of a Kind{}"
                 },
             },
-            j_gstpst_bettercreditcard      = {
+            j_gstpst_bettercreditcard         = {
                 name = "Better Credit Card",
                 text = {
                     {
@@ -697,7 +722,7 @@ return {
                     },
                 },
             },
-            j_gstpst_onearmedbandit        = {
+            j_gstpst_onearmedbandit           = {
                 name = "One Armed Bandit",
                 text =
                 {
@@ -721,7 +746,7 @@ return {
                     }
                 }
             },
-            j_gstpst_wavegoodbye           = {
+            j_gstpst_wavegoodbye              = {
                 name = "Wave Goodbye",
                 text =
                 {
@@ -729,7 +754,7 @@ return {
                     "{C:attention}final{} hand of round"
                 }
             },
-            j_gstpst_tokenofappreciation   = {
+            j_gstpst_tokenofappreciation      = {
                 name = "Token of Appreciation",
                 text =
                 {
@@ -797,21 +822,21 @@ return {
             }
         },
         Other = {
-            gstpst_man           = {
+            gstpst_man               = {
                 name = "Man",
                 text = {
                     "Cannot be",
                     "{C:red}debuffed{}",
                 },
             },
-            gstpst_marked           = {
+            gstpst_marked            = {
                 name = "Marked",
                 text = {
                     "{C:red}Destroyed{} when you get",
                     "rid of this {C:attention}Joker{}"
                 },
             },
-            gstpst_marked_objectsona           = {
+            gstpst_marked_objectsona = {
                 name = "Marked",
                 text = {
                     "{C:red}Destroyed{} when you complete",
@@ -820,7 +845,7 @@ return {
                 },
             },
 
-            gstpst_objectsona_1a = {
+            gstpst_objectsona_1a     = {
                 name = "Balance Beam",
                 text =
                 {
@@ -830,7 +855,7 @@ return {
                     "{C:attention}Reward{}: Earn {C:money}$#1#{}"
                 }
             },
-            gstpst_objectsona_1b = {
+            gstpst_objectsona_1b     = {
                 name = "Canal Crossing",
                 text =
                 {
@@ -839,7 +864,7 @@ return {
                     "{C:attention}Reward{}: Earn {C:money}$#1#{}"
                 }
             },
-            gstpst_objectsona_2 = {
+            gstpst_objectsona_2      = {
                 name = "Obstacle Course",
                 text =
                 {
@@ -850,7 +875,7 @@ return {
                     "{C:attention}Reward{}: {C:tarot}+Charm Tag{}"
                 }
             },
-            gstpst_objectsona_3 = {
+            gstpst_objectsona_3      = {
                 name = "General Knowledge",
                 text =
                 {
