@@ -27,5 +27,8 @@ SMODS.Back {
         }))
       end
     end
+  end,
+  apply = function (self, back)
+    G.GAME.hide_win_ante = true
   end
 }

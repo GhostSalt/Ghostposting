@@ -74,3 +74,12 @@ local gstpstConfigTab = function()
 end
 
 SMODS.current_mod.config_tab = gstpstConfigTab
+
+Ghostposting.ante_display = function ()
+    local scale = 0.4
+    
+  return {n=G.UIT.O, config={object = DynaText({string = {{ref_table = G.GAME.round_resets, ref_value = 'ante'}}, colours = {G.C.IMPORTANT},shadow = true, font = G.LANGUAGES['en-us'].font, scale = 2*scale}),id = 'ante_UI_count'}},
+not G.GAME.hide_win_ante and {n=G.UIT.T, config={text = " ", scale = 0.3*scale}} or nil,
+not G.GAME.hide_win_ante and {n=G.UIT.T, config={text = "/ ", scale = 0.7*scale, colour = G.C.WHITE, shadow = true}} or nil,
+not G.GAME.hide_win_ante and {n=G.UIT.T, config={ref_table = G.GAME, ref_value='win_ante', scale = scale, colour = G.C.WHITE, shadow = true}} or nil
+end
